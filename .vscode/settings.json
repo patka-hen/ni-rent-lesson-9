@@ -1,8 +1,12 @@
 {
-	"python.analysis.extraPaths": [
-      	".venv/Lib/site-packages"
+    "python.analysis.extraPaths": [
+        ".venv/Lib/site-packages"
     ],
-  	"[python]": {
-
+    "[python]": {
+        "editor.defaultFormatter": "charliermarsh.ruff",
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            "source.fixAll": "explicit"
+        }
     }
 }

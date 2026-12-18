@@ -1,0 +1,19 @@
+line-length = 100
+
+[lint]
+select = ["ALL"]
+ignore = [
+    "D203",    # konflikt z D211 (ruff i tak ignoruje jedną z nich)
+    "D213",    # konflikt z D212
+    "COM812",  # konflikt z formatterem ruff format
+    "T201",    # print() jest OK - to aplikacja konsolowa
+    "CPY001",  # nie potrzebujemy nagłówka z prawami autorskimi
+]
+
+[lint.per-file-ignores]
+"tests/*" = [
+    "S101",    # assert w testach jest normalny
+    "PLR2004", # "magiczne liczby" w testach to oczekiwane wartości
+    "D",       # testy nie potrzebują docstringów
+    "INP001",  # tests/ nie musi być paczką
+]
